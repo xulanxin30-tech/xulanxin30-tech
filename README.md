@@ -73,10 +73,13 @@
 
 | Project 项目 | Type 类型 | Tech 技术 | My Role 我的角色 |
 | :--- | :--- | :--- | :--- |
+| [cultural-discount-lab](https://github.com/xulanxin30-tech/cultural-discount-lab) · [Live Demo](https://xulanxin30-tech.github.io/cultural-discount-lab/) | Research-to-Web Interactive Project · 论文转交互作品 | React / TypeScript / ECharts / Leaflet / vis-network / FastAPI | Researcher & Developer · 研究与开发 |
 | [wesing-cocreate](https://github.com/xulanxin30-tech/wesing-cocreate) | TME AI Hackathon Demo · 黑客松作品 | HTML / CSS / JS | Developer · 开发者 |
 | [COMP3500SEF-Group-Project](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project) | Course Group Project · 课程小组项目 | TypeScript | Team Leader · 组长 |
 | [COMP3810SEF-G001-Project](https://github.com/xulanxin30-tech/COMP3810SEF-G001-Project) | Course Group Project · 课程小组项目 | JavaScript | Team Member · 组员 |
 | [COMP2090SEF-Group-Project](https://github.com/xulanxin30-tech/COMP2090SEF-Group-Project-Group-9) | Course Group Project · 课程小组项目 | Python | Team Leader · 组长 |
+
+> 🧪 **Latest research-to-web project**: 我把自己的论文《破茧成蝶，声动全球》做成了一个可交互的策略沙盘，把文化折扣、高低语境、媒介事件等传播学理论转化为可计算参数与决策反馈曲线。
 
 ---
 
