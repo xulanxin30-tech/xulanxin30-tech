@@ -62,9 +62,9 @@ A book-management web app for a student library, built and shipped with a studen
 
 ## Tech stack
 
-**Languages** Python · TypeScript · JavaScript · SQL · HTML / CSS
-**Frameworks & libraries** React · Vite · Express · EJS · FastAPI · ECharts · Leaflet · vis-network
-**Data & platforms** MongoDB · SQLite · Git · GitHub · AWS
+- **Languages** — Python · TypeScript · JavaScript · SQL · HTML / CSS
+- **Frameworks & libraries** — React · Vite · Express · EJS · FastAPI · ECharts · Leaflet · vis-network
+- **Data & platforms** — MongoDB · SQLite · Git · GitHub · AWS
 
 ---
 
