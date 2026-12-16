@@ -1,5 +1,3 @@
-<div align="center">
-
 # Xu Lanxin · 徐兰欣
 
 **Computer Science × Data × New Media Storytelling**
@@ -10,13 +8,9 @@ BSc (Hons) Computer Science, Year 3 — Hong Kong Metropolitan University
 
 ---
 
-### 🎓 Government Scholar · 🏆 4× First Prize · 🔬 Research turned into working software
+### 🎓 Government Scholar · 🏆 4× First Prize · 🤖 7× AI Certification · 🔬 Research turned into working software
 
-*香港特区政府奖学金 · 四项一等奖 · 把研究做成可运行的产品*
-
-</div>
-
-<br>
+*香港特区政府奖学金 · 四项一等奖 · 七项 AI 认证 · 把研究做成可运行的产品*
 
 ## At a glance
 
@@ -24,6 +18,7 @@ BSc (Hons) Computer Science, Year 3 — Hong Kong Metropolitan University
 | :--- | :--- |
 | 🎓 **Scholarship** | Talent Development Scholarship, HKSAR Education Bureau (SPSS) |
 | 🏆 **Awards** | 4 first prizes, 1 second, 1 third — national & provincial competitions |
+| 🤖 **AI certifications** | 7 certifications across Datawhale & iFLYTEK AI Academy |
 | 🔬 **Research** | Turned a communication-studies paper into an interactive web app |
 | 💼 **Leadership** | Team lead on multiple course projects; Secretary, HKMU Computing Society |
 | 🎯 **Applying for** | Postgraduate programmes in Data Science / CS / New Media |
@@ -68,8 +63,7 @@ A book-management web app for a student library, built and shipped with a studen
 
 ---
 
-<details>
-<summary><b>🏆 Honors & awards</b> — full list (click to expand)</summary>
+**🏆 Honors & awards** — full list (click to expand)
 
 | Year | Award | Level / Track |
 | :---: | :--- | :--- |
@@ -81,38 +75,41 @@ A book-management web app for a student library, built and shipped with a studen
 | 2024 | Third Prize, National College Student Innovation & Entrepreneurship Ability Competition — Entrepreneurship Track | National · Final |
 | 2024/25 | Talent Development Scholarship, Self-financing Post-secondary Scholarship Scheme | Government scholarship, HKSAR Education Bureau |
 
-</details>
+**📜 Certifications & job simulations** (click to expand)
 
-<details>
-<summary><b>📜 Certifications & job simulations</b> (click to expand)</summary>
+**Industry job simulations (Forage)**
 
-**Industry job simulations (Forage, Oct 2025)**
-- ☁️ AWS Solutions Architecture — designed a simple, scalable hosting architecture
-- ✈️ British Airways Data Science — modelled lounge eligibility and predicted customer buying behaviour
-- 💻 EA Software Engineering — feature proposal, class design, inventory improvement and live bug fixing
+- 💼 **Accenture — Data Analytics & Visualization** (Oct 2024) — completed tasks in project understanding, data cleaning & modeling, data visualization & storytelling, and client presentation
+- 🖥️ **HPE — Digital Sales** (Jul 2026) — completed tasks in customer onboarding, introducing HPE to customers, customer research, and time management
+- ☁️ **AWS Solutions Architecture** — designed a simple, scalable hosting architecture
+- ✈️ **British Airways Data Science** — modelled lounge eligibility and predicted customer buying behaviour
+- 💻 **EA Software Engineering** — feature proposal, class design, inventory improvement and live bug fixing
 
-**Courses**
+**🤖 AI certifications**
+
+- **Datawhale × ModelScope** — Agent Engineer (Dec 2026)
+- **Datawhale × SenseTime / Raccoon** — AI + Data Analytics capability certification (Dec 2026)
+- **Datawhale × MarsCode (Doubao)** — AI + Programming capability certification (Dec 2026)
+- **iFLYTEK AI Academy** — RAG Engineer Certification (Dec 2026, valid through 2028)
+- **iFLYTEK AI Academy** — Fine-tuning Engineer Certification (Dec 2025, valid through 2028)
+- **iFLYTEK AI Academy** — Agent Engineer Certification (Dec 2025, valid through 2028)
+- **iFLYTEK AI Academy** — Prompt Engineer Certification (Dec 2025, valid through 2028)
+
+**Courses & completion**
+
 - 🌍 Climate Change International Legal Regime — UNITAR & UNEP (InforMEA)
 - 🏫 ICT Essentials for Teachers — UNESCO
 - 🧠 Mental Health First Aid (12-hour standard) — MHFA Hong Kong × HKMU
+- 🎓 Wang On Family Office Academy — Elite Program (Tangerine Education, May 2025)
 
-</details>
-
-<details>
-<summary><b>👥 Leadership & experience</b> (click to expand)</summary>
+**👥 Leadership & experience** (click to expand)
 
 - **Secretary, HKMU Computing Society** (2025/26) — society affairs and event organisation
 - **Intern, HKMU STEM Internship Scheme 2025**
 - **TME AI Hackathon** — participant, Tencent Music Entertainment
 - **Team lead** — multiple course projects (COMP3500SEF, COMP3810SEF)
 
-</details>
-
 ---
-
-<div align="center">
 
 *Code × Data × Media — building things that tell stories.*
 *代码 × 数据 × 媒体 —— 用技术讲故事。*
-
-</div>
