@@ -77,13 +77,31 @@ A book-management web app for a student library, built and shipped with a studen
 
 **📜 Certifications & job simulations** (click to expand)
 
-**Industry job simulations (Forage)**
+**🎯 Forage job simulations — 17 completed**
 
-- 💼 **Accenture — Data Analytics & Visualization** (Oct 2024) — completed tasks in project understanding, data cleaning & modeling, data visualization & storytelling, and client presentation
-- 🖥️ **HPE — Digital Sales** (Jul 2026) — completed tasks in customer onboarding, introducing HPE to customers, customer research, and time management
-- ☁️ **AWS Solutions Architecture** — designed a simple, scalable hosting architecture
-- ✈️ **British Airways Data Science** — modelled lounge eligibility and predicted customer buying behaviour
-- 💻 **EA Software Engineering** — feature proposal, class design, inventory improvement and live bug fixing
+All Forage virtual job simulations are grouped together below, sorted by completion date.
+
+| Company | Simulation | Completed |
+| :--- | :--- | :---: |
+| Accenture | Data Analytics & Visualization | Oct 2024 |
+| Verizon × New York Jobs CEO Council | Cloud Platform | Aug 2025 |
+| Citi | Technology Software Development | Aug 2025 |
+| Clifford Chance | Cyber Security | Aug 2025 |
+| Siemens | Commercial Project Manager | Oct 2025 |
+| British Airways | Data Science | Oct 2025 |
+| AWS | Solutions Architecture | Oct 2025 |
+| Electronic Arts | Software Engineering | Oct 2025 |
+| Deloitte | Cyber | Mar 2026 |
+| HPE | Digital Sales | Jul 2026 |
+| Bloomberg | Client Engagement | Jul 2026 |
+| Mastercard | Advisors & Consulting Services | Jul 2026 |
+| Skyscanner | Software Engineering | Jul 2026 |
+| H2 Ventures | Venture Capital | Jul 2026 |
+| Quantium | Software Engineering | Jul 2026 |
+| EY | Technology Risk | Jul 2026 |
+| Forage Foundations | Marketing Explorer | Jul 2026 |
+
+> In the Accenture simulation, I completed data cleaning & modeling, data visualization & storytelling and a client presentation. In the HPE simulation, I practised customer onboarding, customer research and time management.
 
 **🤖 AI certifications**
 
