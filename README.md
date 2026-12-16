@@ -21,7 +21,7 @@ BSc (Hons) Computer Science, Year 3 — Hong Kong Metropolitan University
 
 ---
 
-<a id="about"></a>
+<a name="about"></a>
 ## 👋 At a glance / 一览
 
 | | |
@@ -39,7 +39,7 @@ BSc (Hons) Computer Science, Year 3 — Hong Kong Metropolitan University
 
 ---
 
-<a id="selected-work"></a>
+<a name="selected-work"></a>
 ## 🛠️ Selected work / 精选项目
 
 ### 🔬 [Culture Crossing](https://github.com/xulanxin30-tech/culture-crossing) — research → product
@@ -68,7 +68,7 @@ A book-management web app for a student library, built and shipped with a studen
 
 ---
 
-<a id="tech-stack"></a>
+<a name="tech-stack"></a>
 ## 🧰 Tech stack / 技术栈
 
 <div align="center">
@@ -98,7 +98,7 @@ A book-management web app for a student library, built and shipped with a studen
 
 ---
 
-<a id="admissions"></a>
+<a name="admissions"></a>
 ## 🎓 For postgraduate admissions / 硕士申请
 
 *For admissions committees — 面向招生委员会*
@@ -113,7 +113,7 @@ A book-management web app for a student library, built and shipped with a studen
 
 ---
 
-<a id="career"></a>
+<a name="career"></a>
 ## 💼 实习求职信息
 
 *面向招聘方 — for recruiters*
@@ -132,7 +132,7 @@ A book-management web app for a student library, built and shipped with a studen
 
 ---
 
-<a id="honors"></a>
+<a name="honors"></a>
 ## 🏆 Honors & certifications / 荣誉与证书
 
 <details>
@@ -201,7 +201,7 @@ All Forage virtual job simulations are grouped together below, sorted by complet
 
 ---
 
-<a id="experience"></a>
+<a name="experience"></a>
 ## 👥 Leadership & experience / 经历
 
 - **Secretary, HKMU Computing Society** (2025/26) — society affairs and event organisation
