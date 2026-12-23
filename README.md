@@ -6,12 +6,12 @@
 
 BSc (Hons) Computer Science, Year 3 — Hong Kong Metropolitan University
 
-[![Email](https://img.shields.io/badge/%F0%9F%93%A7-Jessica.Lanxin.XU@outlook.com-0078D4?style=for-the-badge&logo=outlook&logoColor=white)](mailto:Jessica.Lanxin.XU@outlook.com)
+[![Email](https://img.shields.io/badge/%F0%9F%93%A7-1556259338@qq.com-0078D4?style=for-the-badge&logo=outlook&logoColor=white)](mailto:1556259338@qq.com)
 [![GitHub](https://img.shields.io/badge/GitHub-xulanxin30-tech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xulanxin30-tech)
 
-### 🎓 Government Scholar · 🏆 4× First Prize · 🤖 7× AI Certification · 🔬 Research → Working Software
+### 🎓 Government Scholar · 🏆 4× First Prize · 🤖 8× AI Certification · 🔬 Research → Working Software
 
-*香港特区政府奖学金 · 四项一等奖 · 七项 AI 认证 · 把研究做成可运行的产品*
+*香港特区政府奖学金 · 四项一等奖 · 八项 AI 认证 · 把研究做成可运行的产品*
 
 **One profile, two doors / 一个主页，两种用途**
 
@@ -28,7 +28,7 @@ BSc (Hons) Computer Science, Year 3 — Hong Kong Metropolitan University
 | :--- | :--- |
 | 🎓 **Scholarship** | Talent Development Scholarship, HKSAR Education Bureau (SPSS) |
 | 🏆 **Awards** | 4 first prizes, 1 second, 1 third — national & provincial competitions |
-| 🤖 **AI certifications** | 7 certifications across Datawhale & iFLYTEK AI Academy |
+| 🤖 **AI certifications** | 8 certifications across Datawhale & iFLYTEK AI Academy |
 | 🔬 **Research** | Turned a communication-studies paper into an interactive web app |
 | 💼 **Leadership** | Team lead on multiple course projects; Secretary, HKMU Computing Society |
 | 🎯 **Open to** | Postgraduate programmes (Data Science / CS / New Media) · Internship opportunities |
@@ -107,7 +107,7 @@ A book-management web app for a student library, built and shipped with a studen
 
 **Academic standing.** BSc (Hons) Computer Science, Year 3 at HKMU; recipient of the Talent Development Scholarship (HKSAR Education Bureau, SPSS); 4 first prizes and 2 other awards in national and provincial competitions.
 
-**What I bring.** Full-stack prototyping (React / TypeScript / FastAPI / Python), data visualisation (ECharts, Leaflet, vis-network), and experience leading 7-person teams through complete software lifecycles. Bilingual (English / 中文), with 7 AI certifications and 17 completed Forage job simulations across data, software and consulting.
+**What I bring.** Full-stack prototyping (React / TypeScript / FastAPI / Python), data visualisation (ECharts, Leaflet, vis-network), and experience leading 7-person teams through complete software lifecycles. Bilingual (English / 中文), with 8 AI certifications and 18 completed Forage job simulations across data, software and consulting.
 
 **Target programmes.** MSc / MA in Data Science, Computer Science, or New Media / Communication Studies.
 
@@ -123,12 +123,12 @@ A book-management web app for a student library, built and shipped with a studen
 **我能带来什么**：
 - **项目落地**：把传播学论文做成可交互的策略沙盘（React + TypeScript + FastAPI），中英双语，含可视化与知识图谱。
 - **团队带领**：两次担任课程项目组长，带领 7 人团队走完需求到答辩的完整流程，测试全部通过。
-- **技能栈**：Python、TypeScript、React、FastAPI、ECharts、MongoDB / SQLite；7 项 AI 认证（RAG、微调、Agent、Prompt）。
-- **实战训练**：完成 17 项 Forage 名企线上实习（Accenture、Citi、AWS、Bloomberg、Mastercard、Deloitte、EY 等），覆盖数据分析、软件开发与咨询。
+- **技能栈**：Python、TypeScript、React、FastAPI、ECharts、MongoDB / SQLite；8 项 AI 认证（RAG、微调、Agent、Prompt、金融投研）。
+- **实战训练**：完成 18 项 Forage 名企线上实习（Accenture、Citi、AWS、Bloomberg、Mastercard、Deloitte、EY 等），覆盖数据分析、软件开发与咨询。
 
 **状态**：香港都会大学计算机科学三年级，正在寻找实习机会；可英文 / 中文沟通。
 
-📧 **联系**：[Jessica.Lanxin.XU@outlook.com](mailto:Jessica.Lanxin.XU@outlook.com)
+📧 **联系**：[1556259338@qq.com](mailto:1556259338@qq.com)
 
 ---
 
@@ -151,12 +151,13 @@ A book-management web app for a student library, built and shipped with a studen
 </details>
 
 <details>
-<summary><b>🎯 Forage job simulations — 17 completed / 17 项线上实习（点击展开）</b></summary>
+<summary><b>🎯 Forage job simulations — 18 completed / 18 项线上实习（点击展开）</b></summary>
 
 All Forage virtual job simulations are grouped together below, sorted by completion date.
 
 | Company | Simulation | Completed |
 | :--- | :--- | :---: |
+| Forage | Global Markets Sales and Trading Analyst | Dec 2026 |
 | Accenture | Data Analytics & Visualization | Oct 2024 |
 | Verizon × New York Jobs CEO Council | Cloud Platform | Aug 2025 |
 | Citi | Technology Software Development | Aug 2025 |
@@ -189,6 +190,7 @@ All Forage virtual job simulations are grouped together below, sorted by complet
 - **iFLYTEK AI Academy** — Fine-tuning Engineer Certification (Dec 2025, valid through 2028)
 - **iFLYTEK AI Academy** — Agent Engineer Certification (Dec 2025, valid through 2028)
 - **iFLYTEK AI Academy** — Prompt Engineer Certification (Dec 2025, valid through 2028)
+- **iFLYTEK AI Academy** — AI 金融投研训练营结营证书 (Dec 2026)
 
 **Courses & completion / 课程与结业**
 
@@ -196,6 +198,14 @@ All Forage virtual job simulations are grouped together below, sorted by complet
 - 🏫 ICT Essentials for Teachers — UNESCO
 - 🧠 Mental Health First Aid (12-hour standard) — MHFA Hong Kong × HKMU
 - 🎓 Wang On Family Office Academy — Elite Program (Tangerine Education, May 2025)
+
+</details>
+
+<details>
+<summary><b>🎓 Google for Education certifications / Google for Education 认证（点击展开）</b></summary>
+
+- **Google for Education** — Trainer Skills Assessment, Certificate of Achievement (issued 12/20/2026, valid through 12/20/2029)
+- **Google for Education** — Gemini Certified Faculty (issued 12/20/2026, valid through 12/20/2029)
 
 </details>
 
